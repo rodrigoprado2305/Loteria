@@ -1,0 +1,194 @@
+CREATE DOMAIN INTEIRO AS INTEGER NOT NULL;
+
+CREATE DOMAIN DATA AS DATE;
+
+CREATE TABLE DEZATRASOS (
+    DEZENA_ID  INTEIRO NOT NULL /* INTEIRO = INTEGER NOT NULL */,
+    QTD        INTEIRO /* INTEIRO = INTEGER NOT NULL */
+);
+ALTER TABLE DEZATRASOS ADD CONSTRAINT PK_DEZENA_ID PRIMARY KEY (DEZENA_ID);
+
+
+
+
+CREATE TABLE LOTOFACIL (
+    CONCURSO_LOTOFACIL_ID  INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    DT_SORTEIO             DATA /* DATA = DATE */,
+    BOLA01                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA02                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA03                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA04                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA05                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA06                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA07                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA08                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA09                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA10                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA11                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA12                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA13                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA14                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA15                 INTEIRO /* INTEIRO = INTEGER NOT NULL */
+);
+ALTER TABLE LOTOFACIL ADD CONSTRAINT PK_CONCURSO_LOTOFACIL_ID PRIMARY KEY (CONCURSO_LOTOFACIL_ID);
+
+
+CREATE TABLE LOTOMANIA (
+    CONCURSO_LOTOMANIA_ID  INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    DT_SORTEIO             DATA /* DATA = DATE */,
+    BOLA01                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA02                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA03                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA04                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA05                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA06                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA07                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA08                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA09                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA10                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA11                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA12                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA13                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA14                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA15                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA16                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA17                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA18                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA19                 INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    BOLA20                 INTEIRO /* INTEIRO = INTEGER NOT NULL */
+);
+ALTER TABLE LOTOMANIA ADD CONSTRAINT PK_CONCURSO_LOTOMANIA_ID PRIMARY KEY (CONCURSO_LOTOMANIA_ID);
+
+
+
+CREATE TABLE MEGASENA (
+    CONCURSO_MEGASENA_ID  INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    DT_SORTEIO            DATA /* DATA = DATE */,
+    DEZENA01              INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    DEZENA02              INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    DEZENA03              INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    DEZENA04              INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    DEZENA05              INTEIRO /* INTEIRO = INTEGER NOT NULL */,
+    DEZENA06              INTEIRO /* INTEIRO = INTEGER NOT NULL */
+);
+ALTER TABLE MEGASENA ADD CONSTRAINT PK_CONCURSO_MEGASENA_ID PRIMARY KEY (CONCURSO_MEGASENA_ID);
+
+CREATE OR ALTER VIEW VLOTOFACIL(
+    CONCURSO_LOTOFACIL_ID,
+    DT_SORTEIO,
+    BOLA01,
+    BOLA02,
+    BOLA03,
+    BOLA04,
+    BOLA05,
+    BOLA06,
+    BOLA07,
+    BOLA08,
+    BOLA09,
+    BOLA10,
+    BOLA11,
+    BOLA12,
+    BOLA13,
+    BOLA14,
+    BOLA15)
+AS
+select CONCURSO_LOTOFACIL_ID,
+    DT_SORTEIO,
+    BOLA01,
+    BOLA02,
+    BOLA03,
+    BOLA04,
+    BOLA05,
+    BOLA06,
+    BOLA07,
+    BOLA08,
+    BOLA09,
+    BOLA10,
+    BOLA11,
+    BOLA12,
+    BOLA13,
+    BOLA14,
+    BOLA15 from LOTOFACIL
+;
+
+
+SET TERM ^ ;
+
+create or alter procedure STPINS_LOTOFACIL (
+    CONCURSO_LOTOFACIL_ID integer,
+    DT_SORTEIO date,
+    BOLA01 integer,
+    BOLA02 integer,
+    BOLA03 integer,
+    BOLA04 integer,
+    BOLA05 integer,
+    BOLA06 integer,
+    BOLA07 integer,
+    BOLA08 integer,
+    BOLA09 integer,
+    BOLA10 integer,
+    BOLA11 integer,
+    BOLA12 integer,
+    BOLA13 integer,
+    BOLA14 integer,
+    BOLA15 integer)
+as
+BEGIN
+
+       insert into lotoFACIL ( concurso_lotofacil_id, dt_sorteio,
+         bola01, bola02, bola03, bola04, bola05, bola06, 
+         bola07, bola08, bola09, bola10, bola11, bola12, 
+         bola13, bola14, bola15
+       ) values ( :concurso_lotofacil_id, :dt_sorteio,
+         :bola01, :bola02, :bola03, :bola04, :bola05, :bola06, 
+         :bola07, :bola08, :bola09, :bola10, :bola11, :bola12, 
+         :bola13, :bola14, :bola15);
+
+END^
+
+SET TERM ; ^
+
+
+
+
+SET TERM ^ ;
+
+create or alter procedure STPINS_LOTOMANIA (
+    CONCURSO_LOTOMANIA_ID integer,
+    DT_SORTEIO date,
+    BOLA01 integer,
+    BOLA02 integer,
+    BOLA03 integer,
+    BOLA04 integer,
+    BOLA05 integer,
+    BOLA06 integer,
+    BOLA07 integer,
+    BOLA08 integer,
+    BOLA09 integer,
+    BOLA10 integer,
+    BOLA11 integer,
+    BOLA12 integer,
+    BOLA13 integer,
+    BOLA14 integer,
+    BOLA15 integer,
+    BOLA16 integer,
+    BOLA17 integer,
+    BOLA18 integer,
+    BOLA19 integer,
+    BOLA20 integer)
+as
+BEGIN
+
+       insert into lotomania ( concurso_lotomania_id, dt_sorteio,
+         bola01, bola02, bola03, bola04, bola05, bola06, 
+         bola07, bola08, bola09, bola10, bola11, bola12, 
+         bola13, bola14, bola15, bola16, bola17, bola18, bola19, bola20
+       ) values ( :concurso_lotomania_id, :dt_sorteio,
+         :bola01, :bola02, :bola03, :bola04, :bola05, :bola06, 
+         :bola07, :bola08, :bola09, :bola10, :bola11, :bola12, 
+         :bola13, :bola14, :bola15, :bola16, :bola17, :bola18, :bola19, :bola20);
+
+END^
+
+SET TERM ; ^
+

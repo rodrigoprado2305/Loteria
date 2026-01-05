@@ -1,0 +1,61 @@
+descobri que na lotomania nao sao simplesmente 50 numeros par e 50 numeros impar mas sim 25 numeros par/par 25 numeros impar/impar 25 numeros impar/par e 25 numeros par/impar e assim sendo me facilitava a montagem dos grupos de dezenas que eu sempre acreditei ser o grande pulo da lotomania. no entanto faltava algo: padroes para eu usar essa descoberta, e entao fui a luta e o resultado vou tentar passar para voces uma boa parte. os 4 grupos sao: PAR/PAR 02 04 06 08 20 22 24 26 28 40 42 44 46 48 60 62 64 66 68 80 82 84 86 88 00 IMPAR/IMPAR 11 13 15 17 19 31 33 35 37 39 51 53 55 57 59 71 73 75 77 79 91 93 95 97 99 IMPAR /PAR 10 12 14 16 18 30 32 34 36 38 50 52 54 56 58 70 72 74 76 78 90 92 94 96 98 PAR/IMPAR 01 03 05 07 09 21 23 25 27 29 41 43 45 47 49 61 63 65 67 69 81 83 85 87 89 observem voces que sao 4 grupos distintos, dividindo o volante da lotomania perfeitamente. pequem um folha em branco e um volante da lotomania coloquem os grupos separados um do outro, fica mais facil de entenderem. bem: feito isso, descobri o primeiro grande padrao da lotomania: O EQUILIBRIO DESTES 4 GRUPOS; ou seja: eles devem dar em media 5 dezenas por cada grupo; certo? para perfazer os 20 numeros sorteados; isso seria o equilibrio constante. no entanto as vezes da 4 em um grupo, 6 em outro, 7 em outro e 3 em outro... e assim sucessivamente. isso é o DESIQUILIBRIO. bom para nos separar mos os grupos de dezenas. voces podem pesquisar, que em nenhum concurso as dezenas sorteadas deixararm de dar nos 4 grupos, nunca deu em apenas em 3 dos grupos por exemplo, elas sempre vem nos 4 grupos e isso facilita pra gente. o segundo padrao A VOLTA EM MEDIA DE 3 DEZENAS( eu disse em media) do concurso anterior que todos ja sabem, e o terceiro padrao AS DEZENAS INVERSAS que tem uma pequena media de apariçao juntas, e se tiver mos paciencia e escolher mos bem os grupos, os 20 pontos e questao de tempo. ate aqui entenderam? vou aguardar se houver alguma duvida, perguntem, melhor esclarecer agora no inicio, pois depois nao mais, ok? sorte a todos. prosseque depois...
+
+
+2 jogos de exemplo:
+
+0, 4, 6, 20, 23, 34, 44, 45, 56, 58, 67, 72, 82, 86, 92, 15, 30, 35, 37, 79
+7, 8, 11, 37, 39, 41, 48, 50, 52, 54, 62, 66, 74, 76, 79, 33, 44, 55, 67, 92
+
+1 º parte da teoria
+--
+
+GRUPO 01,PAR/PAR  = 0 eh par 2 eh impar, 02
+02 04 06 08 20 22 24 26 28 40 42 44 46 48 60 62 64 66 68 80 82 84 86 88 00 = 25 dez
+
+GRUPO 02,IMPAR/IMPAR 
+11 13 15 17 19 31 33 35 37 39 51 53 55 57 59 71 73 75 77 79 91 93 95 97 99 = 25 dez
+
+GRUPO 03,IMPAR /PAR = 1 eh impar 0 eh par = 10
+10 12 14 16 18 30 32 34 36 38 50 52 54 56 58 70 72 74 76 78 90 92 94 96 98 = 25 dez 
+
+GRUPO 04,PAR/IMPAR 
+01 03 05 07 09 21 23 25 27 29 41 43 45 47 49 61 63 65 67 69 81 83 85 87 89 = 25 dez
+                                                                             ______
+                                                                              100 dez 
+
+observem voces que sao 4 grupos distintos,
+
+2 º parte da teria
+
+entao pessoal... observem voces que a harmonia deste esquema é supreendente... vamos entao pegar o grupo PAR/PAR e o grupo IMPAR/IMPAR. somente dentro desses grupos temos as gemeas: no grupo PAR/PAR:             22 44 66 88 00       e no IMPAR/IMPAR:             11 33 55 77 99      . entao descartamos essas em principio, restara 1 grupo de 20 dezenas PAR/PAR: 02 04 06 08 20 24 26 28 40 42 46 48 60 62 64 68 80 82 84 86 e 1 grupo de 20 dezenas IMPAR/IMPAR: 13 15 17 19 31 35 37 39 51 53 57 59 71 73 75 79 91 93 95 97. muito bem, agora observem que as inversas do grupo PAR/PAR estao dentro do proprio grupo ex: 02/20 04/40 26/62 e etc... no grupo IMPAR/IMPAR a mesma coisa, as inversas estao dentro do proprio grupo ex: 13/31 37/73 57/75 e etc... agora vamos aos outro 2 grupos. esses grupos IMPAR/PAR e PAR/IMPAR nao tem gemeas, no entanto, as inversas nao estao dentro do grupo, mas sim 1 grupo é o inverso do outro: ex: 14/41 38/83 74/47 e etc... assim sendo temos no resumo: descartando as 10 gemeas temos: 20 dezenas PAR/PAR 20 dezenas IMPAR/IMPAR= 40 dezenas +25 IMPAR/PAR = 25 PAR/IMPAR= 90 dezenas. bem amigos, chegamos ao ponto crucial: temos 90 dezenas, sendo que 45 sao inversas das outras 45( se voces dividirem vao ver que e assim) muito bem, agora temos que montar os grupos de dezenas, eis o grande pulo da lotomania... a partir daqui vamos dividir os grupos e montar o esquema propriamente dito. vamos aquardar e ver se todos entenderam ate aqui. vamos prossequir depois... uma observaçao: esse esquema nao é o bam bam bam, é um esquema que eu criei, e funcionou, entao nao quer dizer que seja o melhor de todos, nada disso, é apenas mais um esquema dentre tantos outros. sorte a todos.
+
+GRUPO 01,PAR/PAR  = 0 eh par 2 eh impar, 02
+02 04 06 08 20 22 24 26 28 40 42 44 46 48 60 62 64 66 68 80 82 84 86 88 00 
+gemeas: 22 44 66 88 00
+02 04 06 08 20 24 26 28 40 42 46 48 60 62 64 68 80 82 84 86 (,as gemeas)  = 20 dez
+inversas: 02/20 04/40 26/62
+
+
+
+GRUPO 02,IMPAR/IMPAR 
+11 13 15 17 19 31 33 35 37 39 51 53 55 57 59 71 73 75 77 79 91 93 95 97 99 
+gemeas: 11 33 55 77 99
+13 15 17 19 31 35 37 39 51 53 57 59 71 73 75 79 91 93 95 97(- as gemeas)    = 20 dez
+inversas: 13/31 37/73 57/75
+
+
+
+GRUPO 03,IMPAR /PAR = 1 eh impar 0 eh par = 10
+10 12 14 16 18 30 32 34 36 38 50 52 54 56 58 70 72 74 76 78 90 92 94 96 98  = 25 dez  
+Grupo 03 eh o inverso pro grupo 04: 14/41 38/83 74/47
+
+
+GRUPO 04,PAR/IMPAR 
+01 03 05 07 09 21 23 25 27 29 41 43 45 47 49 61 63 65 67 69 81 83 85 87 89  = 25 dez  
+                                                                             ______
+                                                                              90 dez  (excluir as gemeas)
+45 sao inversas das outras 45
+
+
+gemeas: 22 44 66 88 00
+gemeas: 11 33 55 77 99

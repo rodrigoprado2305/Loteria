@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2012/09/14 11:17:48.000.800,C:\Desenvolvimento\Delphi\Desenv\trunk\Loteria\Fontes\FrmNovoJogo.dfm=C:\Desenvolvimento\Delphi\Desenv\trunk\Loteria\Unit1.dfm</Transaction>
+    <Transaction>2014/06/24 10:14:19.000.825,=D:\Desenvolvimento\Delphi\Loteria\Unit1.pas</Transaction>
+    <Transaction>2025/12/26 16:44:30.000.459,=D:\github\Rod\Delphi\Loteria\Unit1.pas</Transaction>
+    <Transaction>2025/12/26 16:48:15.000.015,D:\github\Rod\Delphi\Loteria\Fontes\uMegaSenha.pas=D:\github\Rod\Delphi\Loteria\Unit1.pas</Transaction>
+    <Transaction>2025/12/26 16:49:15.000.601,D:\github\Rod\Delphi\Loteria\Fontes\uMegaSena.pas=D:\github\Rod\Delphi\Loteria\Fontes\uMegaSenha.pas</Transaction>
+  </Transactions>
+</BorlandProject>

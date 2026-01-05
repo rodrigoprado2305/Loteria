@@ -1,0 +1,82 @@
+SET TERM ^ ;
+
+create or alter procedure STPINS_LOTOFACIL (
+    CONCURSO_LOTOFACIL_ID integer,
+    DT_SORTEIO date,
+    BOLA01 integer,
+    BOLA02 integer,
+    BOLA03 integer,
+    BOLA04 integer,
+    BOLA05 integer,
+    BOLA06 integer,
+    BOLA07 integer,
+    BOLA08 integer,
+    BOLA09 integer,
+    BOLA10 integer,
+    BOLA11 integer,
+    BOLA12 integer,
+    BOLA13 integer,
+    BOLA14 integer,
+    BOLA15 integer)
+as
+BEGIN
+
+       insert into lotoFACIL ( concurso_lotofacil_id, dt_sorteio,
+         bola01, bola02, bola03, bola04, bola05, bola06, 
+         bola07, bola08, bola09, bola10, bola11, bola12, 
+         bola13, bola14, bola15
+       ) values ( :concurso_lotofacil_id, :dt_sorteio,
+         :bola01, :bola02, :bola03, :bola04, :bola05, :bola06, 
+         :bola07, :bola08, :bola09, :bola10, :bola11, :bola12, 
+         :bola13, :bola14, :bola15);
+
+END^
+
+SET TERM ; ^
+
+/* Following GRANT statetements are generated automatically */
+
+GRANT INSERT ON LOTOFACIL TO PROCEDURE STPINS_LOTOFACIL;
+
+/* Existing privileges on this procedure */
+
+GRANT EXECUTE ON PROCEDURE STPINS_LOTOFACIL TO SYSDBA;
+
+
+
+
+
+
+SET TERM ^ ;
+
+create or alter procedure stpins_megasena (
+    concurso_megasena_id integer,
+    dt_sorteio date,
+    bola01 integer,
+    bola02 integer,
+    bola03 integer,
+    bola04 integer,
+    bola05 integer,
+    bola06 integer)
+as
+BEGIN
+
+       insert into megasena ( concurso_megasena_id, dt_sorteio,
+         bola01, bola02, bola03, bola04, bola05, bola06
+       ) values ( :concurso_megasena_id, :dt_sorteio,
+         :bola01, :bola02, :bola03, :bola04, :bola05, :bola06);
+
+END^
+
+SET TERM ; ^
+
+/* Following GRANT statements are generated automatically */
+
+GRANT INSERT ON megasena TO PROCEDURE STPINS_megasena;
+
+/* Existing privileges on this procedure */
+
+GRANT EXECUTE ON PROCEDURE STPINS_megasena TO SYSDBA;
+
+
+

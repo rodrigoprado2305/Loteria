@@ -1,0 +1,178 @@
+LOTOFÁCIL
+
+1º PADRÃO 
+PAR/PAR – IMPAR/IMPAR – IMPAR/PAR – PAR/IMPAR 
+
+2º PADRÃO
+Observar a repetição em média de 8 números do sorteio anterior e a incidência de 7 Pares e 8 Ímpares (para a composição de um grupo de 15 números; caso deseje compor grupos com mais dezenas, para jogar com 16 dz, 17 dz, 18 dz, etc..., aumente proporcionalmente a repetição e a incidência Par/Ímpar); 
+
+3º PADRÃO
+AS DEZENAS INVERSAS (01/10 – 02/20 – 12/21), que possuem razoável média de aparição juntas (36,36%);
+
+4º PADRÃO
+Separação das dezenas gêmeas do PAR/PAR (22) e IMPAR/IMPAR (11);
+
+RESULTADO DOS QUATRO PADRÕES:
+
+01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25
+
+PAR/PAR= 02–04–06–08–20-24 (escolher 3 a 4 dz – ver grupos próximo post)
+IMPAR/IMPAR = 13–15–17–19 (escolher 2 a 3 dz – ver grupos próximo post)
+IMPAR/PAR = 10–12–14–16–18–23 (escolher 3 a 4 dz – ver grupos próximo post)
+PAR/IMPAR = 01-03–05–07–09–21–25 (escolher 3 a 4 dz – ver grupos próximo post)
+INVERSAS = 10–20–21 (escolher 3 a 4 dz – ver grupos próximo post)
+GÊMEAS = 11–22 (escolher 3 a 4 dz – ver grupos próximo post).
+
+OBSERVAÇÕES IMPORTANTES:
+- O princípio básico deste estudo teve como “inspiração” as constatações iniciais do Sr. Carlos Magnum na Lotomania;
+- Para compor os grupos, há necessidade do estudo das “Tendências” (sugiro os últimos 15 sorteios);
+- Sem sorte, método e perseverança você não terá sucesso não só na obtenção de 14 ou 15 pontos, como dificilmente terá relativo êxito em outras empreitadas de sua vida;
+- Não deposite todas as suas fichas de sucesso na vida no jogo, no caso a Lotofácil, porém a tenha como uma diversão que poderá eventualmente trazer-lhe uma surpresa agradável. A verdadeira riqueza vem através do TRABALHO. 
+- Tópico aberto para críticas e sugestões no intuito de melhorar do “esquema”.
+
+
+
+PAR/PAR=      02–04–06–08–20-24
+IMPAR/IMPAR = 13–15–17–19
+IMPAR/PAR =   10–12–14–16–18–23
+PAR/IMPAR =   01-03–05–07–09–21–25
+INVERSAS =    10–20–21
+GÊMEAS =      11–22
+
+GRUPOS PARA COMBINAÇÃO
+
+PAR/PAR: 02 04 06 08 20 24
+
+GRUPOS DE 3 DZ	
+02-04-06	
+02-04-08	
+02-04-20	
+02-04-24	
+02-06-08	
+02-06-20	
+02-06-24	
+02-08-20	
+02-08-24	
+02-20-24
+04-06-08
+04-06-20
+04-06-24
+04-08-20
+04-08-24
+04-20-24
+06-08-20
+06-08-24
+06-20-24
+08-20-24
+
+GRUPOS DE 4 DZ
+02-04-06-08
+02-04-06-20
+02-04-06-24
+02-06-08-20
+02-06-08-24
+02-08-20-24
+04-06-08-20
+04-06-08-24
+06-08-20-24
+
+IMPAR/IMPAR: 13 15 17 19
+
+GRUPOS DE 2 DZ 
+13-15 
+13-17 
+13-19 
+15-17
+15-19
+17-19
+
+GRUPOS DE 3 DZ
+13-15-17
+13-15-19
+15-17-19
+
+IMPAR/PAR: 10 12 14 16 18 23
+
+GRUPOS DE 3 DZ	
+10-12-14	
+10-12-16	
+10-12-18	
+10-12-23	
+10-14-16	
+10-14-18	
+10-14-23	
+10-16-18	
+10-16-23	
+10-18-23
+12-14-16
+12-14-18
+12-14-23
+12-16-18
+12-16-23
+12-18-23
+14-16-18
+14-16-23
+16-18-23
+
+GRUPOS DE 4 DZ
+10-12-14-16
+10-12-14-18
+10-12-14-23
+10-14-16-18
+10-14-16-23
+10-14-18-23
+12-14-16-18
+12-14-16-23
+14-16-18-23
+
+PAR/IMPAR: 01 03 05 07 09 21 25
+
+GRUPO DE 4 DZ	
+01-03-05-07	
+01-03-05-09	
+01-03-05-21	
+01-03-05-25	
+01-05-07-09	
+01-05-07-21	
+01-05-07-25
+01-07-09-21
+01-07-09-25
+01-09-21-25
+03-05-07-09
+03-05-07-21
+03-05-07-25
+05-07-09-21
+05-07-09-25
+07-09-21-25
+
+GRUPO DE 5 DZ
+01-03-05-07-09
+01-03-05-07-21
+01-03-05-07-25
+03-05-07-09-21
+03-05-07-09-25
+05-07-09-21-25 
+
+GÊMEAS: 11 22
+
+GRUPO DE 1 DZ	
+11	
+22	
+
+GRUPO DE 2 DZ
+11-22
+
+INVERSAS: 10 20 21
+
+GRUPO DE 1 DZ	
+10	
+20	
+21	
+
+GRUPO DE 2 DZ
+10-20
+10-21
+20-21
+
+GRUPO DE 3 DZ
+10-20-21 

@@ -1,0 +1,10 @@
+16 dz = 16 jogos
+17 dz = 134 jogos
+18 dz = 816 jogos
+19 dz = 3.876 mil jogos
+20 dz = 15.504 mil jogos
+21 dz = 54.264 mil jogos
+22 dz = 170.544 mil jogos
+23 dz = 490.314 mil jogos
+24 dz = 1.307.504 mil jogos
+25 dz = 3.268.760 mil jogos

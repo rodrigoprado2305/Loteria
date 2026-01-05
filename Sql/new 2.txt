@@ -1,0 +1,48 @@
+SET TERM ^ ;
+
+create or alter procedure STPINS_LOTOMANIA (
+    CONCURSO_LOTOMANIA_ID integer,
+    DT_SORTEIO date,
+    BOLA01 integer,
+    BOLA02 integer,
+    BOLA03 integer,
+    BOLA04 integer,
+    BOLA05 integer,
+    BOLA06 integer,
+    BOLA07 integer,
+    BOLA08 integer,
+    BOLA09 integer,
+    BOLA10 integer,
+    BOLA11 integer,
+    BOLA12 integer,
+    BOLA13 integer,
+    BOLA14 integer,
+    BOLA15 integer,
+    BOLA16 integer,
+    BOLA17 integer,
+    BOLA18 integer,
+    BOLA19 integer,
+    BOLA20 integer)
+as
+BEGIN
+
+       insert into lotomania ( concurso_lotomania_id, dt_sorteio,
+         bola01, bola02, bola03, bola04, bola05, bola06, 
+         bola07, bola08, bola09, bola10, bola11, bola12, 
+         bola13, bola14, bola15, bola16, bola17, bola18, bola19, bola20
+       ) values ( :concurso_lotomania_id, :dt_sorteio,
+         :bola01, :bola02, :bola03, :bola04, :bola05, :bola06, 
+         :bola07, :bola08, :bola09, :bola10, :bola11, :bola12, 
+         :bola13, :bola14, :bola15, :bola16, :bola17, :bola18, :bola19, :bola20);
+
+END^
+
+SET TERM ; ^
+
+/* Following GRANT statetements are generated automatically */
+
+GRANT INSERT ON LOTOMANIA TO PROCEDURE STPINS_LOTOMANIA;
+
+/* Existing privileges on this procedure */
+
+GRANT EXECUTE ON PROCEDURE STPINS_LOTOMANIA TO SYSDBA;

@@ -1,0 +1,13 @@
+Log de Atualizações:
+
+2.0.1.0
+  *Na aba estatísticas, foi agrupa apenas um panel com as informações úteis.
+  *Ao selecionar um jogo surprezinha o mesmo é armazenado em "Logs: Estatísticas para jogar: "
+
+2.0.0.0
+  *Novo carregamento do arquivo de html da loto, mais ágil
+  *Novo esquema de estatísticas
+  *Novo modelo de abas pro layout
+  *Mudanças no sobre e formas de acesso via arquivo de configuração.ini
+  *Mais facilidade em verificar as estatísticas
+  *Incluído verificado de jogos para supresinha.
